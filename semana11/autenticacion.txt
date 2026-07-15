@@ -1,0 +1,15 @@
+el login es el proceso que permite identificar y verificar
+la identidad de un usuario antes de darle acceso a una aplicacion.
+
+se realiza generalmente mediante un correo y una contraseña,
+garantizando que solo personas autorizadas puedan ingresar.
+
+algunas rutas deben estar protegidas por que contienen informacion
+privada o funciones importantes del sistema. esto evita que usuarios
+no aturizados accedan o modifiquen datos sensibles.
+
+no se debe exponer informacio como contraseñas, documentos
+de identidad o datos personales.
+
+tampoco deben mostrarse tokens, claves de API ni informacion
+confidencial de los usuarios o la comunidad.

@@ -1,0 +1,14 @@
+Una plataforma tecnologica que promueve la participacion ciudadana 
+necesita una base de datos para organizar y almacenar la informacion 
+de usuarios, causas y apoyos de manera ordenada.
+
+Esto permite hacer seguimiento a las actividades y mantener un registro
+confiable. 
+
+la autenticacion de usuarios es importante por que asegura que solo
+personas autorizadas puedan acceder y participar en la plataforma.
+ademas, ayuda a proteger las cuentas y evitar suplantaciones de
+identidad.
+
+por otro lado, la proteccion de la informacion es fundamental para
+cuidar los datos personales y sensibles de la comunidad.

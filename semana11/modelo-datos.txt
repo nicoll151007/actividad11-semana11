@@ -1,0 +1,26 @@
+ 
+ entidad: causa
+
+ campos principales:
+ -id
+ -titulo
+ -descripcion
+ -fecha
+ -usuario
+
+ proposito:
+ guardar las causas comunitarias creadas por los usuarios para que
+sean visibles en la plataforma..
+
+entidad: apoyo 
+
+campos princiopales: 
+-id
+-causa_id
+-usuario_id
+-tipo_apoyo
+-fecha
+
+proposito:
+registrar los apoyos que recibe cada causa y permitir hacer
+seguimiento a la participacion de los usuarios.

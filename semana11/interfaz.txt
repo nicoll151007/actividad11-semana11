@@ -1,0 +1,18 @@
+la interfaz tendria un formulario donde los usuarios puedean crear una 
+causa con titulo y descripcion. 
+
+tambien habria uan lista donde se muestren todas las causas disponibles
+para que las personas puedan verlas.
+
+cada causa tendria un boton para apoyar y un contador que muestre
+cuantos apoyos ha recibido.
+
+la interfaz debe ser clara, facil de usar y no mostrar informacion
+privada de los usuarios. 
+
+
+
+
+
+
+
